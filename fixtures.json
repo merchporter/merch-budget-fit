@@ -1,0 +1,55 @@
+[
+  {
+    "currency": "USD",
+    "estimateOnly": true,
+    "needBy": null,
+    "budgetCents": 40000,
+    "original": {
+      "items": [
+        {
+          "sku": "notebook",
+          "color": "White",
+          "quantity": 30,
+          "unitCents": 1845,
+          "lineCents": 55350
+        }
+      ],
+      "quantity": 30,
+      "subtotalCents": 55350,
+      "shippingCents": 2680,
+      "totalCents": 58030,
+      "estimatedDelivery": "2026-12-30",
+      "meetsDeadline": null,
+      "withinBudget": false
+    },
+    "recommended": {
+      "items": [
+        {
+          "sku": "notebook",
+          "color": "White",
+          "quantity": 30,
+          "unitCents": 1845,
+          "lineCents": 55350
+        }
+      ],
+      "quantity": 30,
+      "subtotalCents": 55350,
+      "shippingCents": 2680,
+      "totalCents": 58030,
+      "estimatedDelivery": "2026-12-30",
+      "meetsDeadline": null,
+      "withinBudget": false
+    },
+    "budgetFit": {
+      "minimum": 30,
+      "maximum": 19,
+      "maximumTotalCents": 39870,
+      "remainingCents": 130,
+      "meetsMinimum": false,
+      "estimatedDelivery": "2026-12-30"
+    },
+    "savingsCents": 0,
+    "extraQuantity": 0,
+    "nextStep": "Estimates include shipping before tax. No order has been placed. The lowest estimate exceeds the budget. Fewer pieces could fit. The requested quantity remains unchanged. Keep the original quantities. Confirm sizes and timing with the buyer before ordering."
+  }
+]
